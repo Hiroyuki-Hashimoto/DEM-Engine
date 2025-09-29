@@ -127,7 +127,13 @@ include_directories(${CMAKE_CUDA_TOOLKIT_INCLUDE_DIRECTORIES})
 # Install destinations for data and demo programs
 #------------------------------------------------------------
 
-set(DEME_INSTALL_DEMO "bin")
+set(DEME_INSTALL_DEMO "bin_demo")
+
+#------------------------------------------------------------
+# Install destinations for user-custom programs
+#------------------------------------------------------------
+
+set(DEME_INSTALL_CUSTOM "bin_custom")
 
 # ---------------------------------------------------------------------------- #
 # Source-level configuration
@@ -297,4 +303,5 @@ install(DIRECTORY ${CMAKE_CURRENT_LIST_DIR}/src/kernel/ DESTINATION ${CMAKE_INST
 # Build embedded demos
 # ---------------------------------------------------------------------------- #
 add_subdirectory(src/demo)
+add_subdirectory(src/custom_cases)
 
